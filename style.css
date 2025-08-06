@@ -1,0 +1,65 @@
+body {
+    font-family: 'Lora', serif;
+    background-color: #24334c; /* Novo fundo azul-escuro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.card-container {
+    background-color: #24334c; /* Fundo do cartão na mesma cor */
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    padding: 30px;
+    max-width: 350px;
+    width: 90%;
+}
+
+.logo {
+    width: 80%; /* Ajusta o tamanho do logo */
+    height: auto;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 1.8em;
+    color: #E5C27F; /* Cor do texto (se necessário) */
+    margin: 0 0 5px;
+    font-family: 'Playfair Display', serif;
+}
+
+h2 {
+    font-size: 1.2em;
+    color: #E5C27F; /* Cor do texto (se necessário) */
+    margin: 0 0 25px;
+    font-weight: 400;
+    font-family: 'Lora', serif;
+}
+
+.link-button {
+    display: block;
+    width: 90%;
+    padding: 15px 20px;
+    margin: 0 auto 15px auto;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: 600;
+    color: #24334c; /* Texto na cor do fundo */
+    background-color: #E5C27F; /* Botões na cor dourada */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    font-family: 'Lora', serif;
+}
+
+.link-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(229, 194, 127, 0.3);
+}
+
+.link-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(229, 194, 127, 0.5);
+}
