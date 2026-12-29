@@ -1,27 +1,47 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Camila Fentanes - Cartão Digital</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camila Fentanes | Advogada</title>
+<meta name="description" content="Advogada, OAB/MG 238.565 e OAB/BA 43.267. Atendimento em Felisburgo/MG e por videoconferência, mediante agendamento.">
+<meta name="theme-color" content="#2E3456">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Camila Fentanes | Advogada">
+<meta property="og:description" content="OAB/MG 238.565 | OAB/BA 43.267. Contatos e áreas de atuação.">
+<meta property="og:url" content="https://camilafentanes.github.io/Cart-o-de-Visita/">
+<meta property="og:image" content="https://camilafentanes.github.io/Cart-o-de-Visita/previa.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<main class="cartao">
+  <h1><img src="logo.png" width="840" height="604" alt="Camila Fentanes, Advogada"></h1>
+  <p class="oab">OAB/MG 238.565 <span aria-hidden="true">|</span> OAB/BA 43.267</p>
+  <p class="areas">Bancário, Civil, Consumidor, Família, Previdenciário e Inventários</p>
 
-    <div class="card-container">
-        <img src="logo.jpg" alt="Logo Camila Fentanes Advogada" class="logo">
-        
-        <div class="links-container">
-            <a href="https://wa.me/5571988126497" target="_blank" class="link-button whatsapp">WhatsApp</a>
-            
-            <a href="https://www.instagram.com/camilafentanes" target="_blank" class="link-button instagram">Instagram</a>
-            
-            <a href="https://www.linkedin.com/in/camila-fentanes-moreira-1b023311a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app " class="link-button linkedin">LinkedIn</a>
-        </div>
-    </div>
+  <a class="principal" href="https://wa.me/5571988126497?text=Ol%C3%A1!%20Vim%20pelo%20cart%C3%A3o%20digital%20e%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20atendimento.">Falar pelo WhatsApp</a>
+  <a class="principal vazado" href="camila-fentanes.vcf" download>Salvar nos contatos</a>
 
+  <nav aria-label="Outros canais">
+    <a href="https://camilafentanesadvogada.jusfy.com.br">Site do escritório</a>
+    <a href="https://www.instagram.com/camilafentanes">Instagram</a>
+    <a href="https://www.linkedin.com/in/camila-fentanes-moreira-1b023311a">LinkedIn</a>
+    <a href="mailto:camilafentanes.adv@gmail.com">E-mail</a>
+  </nav>
+
+  <p class="local">Atendimento presencial em Felisburgo/MG ou por videoconferência, mediante agendamento.</p>
+  <button type="button" id="enviar" hidden>Compartilhar este cartão</button>
+</main>
+<script>
+const b=document.getElementById('enviar');
+if(navigator.share){b.hidden=false;b.onclick=()=>navigator.share({title:'Camila Fentanes | Advogada',url:location.href}).catch(()=>{});}
+</script>
 </body>
 </html>
